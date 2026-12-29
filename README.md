@@ -78,6 +78,4 @@ The converted MP3 is stored under audio/output/.
 - Audio quality selection
 - Batch processing
 
-## Author
 
-[Rupesh](https://github.com/Mr-Rupesh)
